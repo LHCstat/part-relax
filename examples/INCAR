@@ -1,0 +1,22 @@
+ENCUT = 500
+EDIFF = 1E-5
+EDIFFG = -0.01
+
+ISMEAR = 0
+SIGMA = 0.05
+NPAR = 4
+LORBIT = 11
+
+LDAU       = .TRUE.
+LDAUTYPE   = 2
+LDAUL      =  -1   2  -1
+LDAUU      = 0.0 4.0 0.0
+LDAUJ      = 0.0 0.0 0.0
+LDAUPRINT  = 0
+LMAXMIX    = 4
+ISTART = 0
+ICHARG = 2
+LWAVE = .TRUE.
+LCHARG = .TRUE.
+IBRION = -1
+NSW = 0

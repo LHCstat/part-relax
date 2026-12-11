@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+evaluation/
+POTCAR
+WAVECAR
+CHGCAR
+OUTCAR*
+vasprun.xml
+vasp.log
+CONTCAR.constrained*
+history.jsonl
+lbfgs_state.json*
+status.json
+slurm-*.out
